@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nnenda Travels</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="logo">Nnenda Travels ✈️</div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#packages">Packages</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <button class="btn-primary">Book Now</button>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="overlay"></div>
+      <div class="hero-text">
+        <h1>Discover Your Next Adventure</h1>
+        <p>Luxury escapes, hidden gems, and unforgettable memories.</p>
+        <button class="btn-primary">Start Exploring</button>
+      </div>
+    </section>
+    <img src="./destination.jpg" alt="destination" />
+    <!-- BOOKING SECTION -->
+    <section class="booking">
+      <form>
+        <input type="text" placeholder="From" />
+        <input type="text" placeholder="To" />
+        <input type="date" />
+        <input type="date" />
+        <button type="submit">Search</button>
+      </form>
+    </section>
+
+    <!-- DESTINATIONS -->
+    <section id="destinations" class="destinations">
+      <h2>Popular Destinations</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="images/paris.jpg" alt="Paris" />
+          <div class="card-content">
+            <h3>Paris, France</h3>
+            <p>The city of lights and love awaits you.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/bali.jpg" alt="Bali" />
+          <div class="card-content">
+            <h3>Bali, Indonesia</h3>
+            <p>Tropical paradise filled with culture and beauty.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/nyc.jpg" alt="New York" />
+          <div class="card-content">
+            <h3>New York, USA</h3>
+            <p>The city that never sleeps — live your dream!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PACKAGES -->
+    <section id="packages" class="packages">
+      <h2>Exclusive Travel Packages</h2>
+      <div class="grid">
+        <div class="package-card">
+          <h3>7-Day Bali Getaway</h3>
+          <p>From $899 • Flights, hotel, and tours included</p>
+          <button>View Details</button>
+        </div>
+
+        <div class="package-card">
+          <h3>Romantic Paris Escape</h3>
+          <p>From $999 • Luxury stay and wine tasting</p>
+          <button>View Details</button>
+        </div>
+
+        <div class="package-card">
+          <h3>New York Explorer</h3>
+          <p>From $799 • City tours and Broadway tickets</p>
+          <button>View Details</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+      <div class="content">
+        <h2>About Nnenda Travels</h2>
+        <p>
+          At Nnenda Travels, we craft unforgettable travel experiences. From
+          exotic escapes to local adventures, we take care of every detail so
+          you can focus on the journey ahead.
+        </p>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+      <h2>What Our Travelers Say</h2>
+      <div class="grid">
+        <div class="testimonial">
+          <p>
+            “Every part of our honeymoon was magical — thank you DreamTrip!”
+          </p>
+          <span>- Sarah, UK</span>
+        </div>
+        <div class="testimonial">
+          <p>
+            “The Bali tour was life-changing! Everything was planned perfectly.”
+          </p>
+          <span>- Daniel, Canada</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <h2>Contact Us</h2>
+      <form>
+        <input type="text" placeholder="Full Name" required />
+        <input type="email" placeholder="Email Address" required />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn-primary">Send Message</button>
+      </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>🌍 Nnenda Travels | © 2025 All Rights Reserved</p>
+      <div class="socials">
+        <a href="#">Facebook</a> | <a href="#">Instagram</a> |
+        <a href="#">LinkedIn</a>
+      </div>
+    </footer>
+  </body>
+</html>
